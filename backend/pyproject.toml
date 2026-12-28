@@ -38,8 +38,8 @@ dev = [
     "httpx>=0.29.0",
     "pytest>=9.2.0",
     "pytest-asyncio>=1.5.0",
-    "ruff>=0.17.6",
-    "pyrefly>=1.5.2",
+    "ruff>=0.17.8",
+    "pyrefly>=1.5.3",
 ]
 
 [tool.uv.sources]
