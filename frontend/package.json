@@ -43,7 +43,7 @@
     "babel-plugin-react-compiler": "1.0.0",
     "eslint": "^9.7",
     "eslint-config-next": "16.2.9",
-    "jsdom": "^31.0.1",
+    "jsdom": "^31.3.0",
     "prettier": "3.8.4",
     "tailwindcss": "^4",
     "typescript": "^6",
